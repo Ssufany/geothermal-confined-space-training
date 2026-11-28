@@ -1,0 +1,28 @@
+{
+  "id": 5,
+  "title": "第 5 关｜气体检测",
+  "shortTitle": "气体检测",
+  "intro": "进入阀门井前，完成机械通风和井外分层检测。",
+  "objectives": {
+    "ventilate": "走到防爆风机旁，按 E 启动通风",
+    "ventilating": "保持通风，等待配置时长结束",
+    "detect": "走到阀门井旁，按 E 使用泵吸式采样器",
+    "pass": "三层检测合格，将读数填入作业票",
+    "complete": "第 5 关完成"
+  },
+  "actions": {
+    "startFan": "启动防爆风机",
+    "openDetector": "打开分层检测面板",
+    "enterUnsafe": "只测井口并下井",
+    "smellUnsafe": "闻一下没味道就下井",
+    "record": "确认合格并记录作业票",
+    "reventilate": "读数不合格，返回继续通风"
+  },
+  "feedback": {
+    "unsafeEntry": "只测井口不能排除井底风险。下层 H₂S 和缺氧正在造成暴露伤害。",
+    "unsafeSmell": "嗅觉不能替代检测。高浓度 H₂S 会导致嗅觉麻痹。",
+    "failedReading": "存在不合格读数，禁止进入，返回通风后重新分层检测。",
+    "passed": "上、中、下三层均已按氧气→可燃气→有毒气体顺序检测，读数合格。"
+  },
+  "scoring": { "incompleteEntry": 25, "smellEntry": 25, "missedSequence": 5 }
+}

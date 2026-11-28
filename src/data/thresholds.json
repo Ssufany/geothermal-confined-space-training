@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "notice": "默认教学参数，以公司制度和安全部门审核值为准",
+  "oxygen": { "min": 19.5, "max": 23.5, "fresh": 20.9 },
+  "h2sLowPpm": 10,
+  "coLowPpm": 20,
+  "lelMaxPercent": 10,
+  "detectionValidMinutes": 30,
+  "ventilationSeconds": 6,
+  "rescueLimitSeconds": 150,
+  "layers": {
+    "upper": {
+      "label": "上层",
+      "initial": { "o2": 20.1, "h2s": 2, "co": 1, "co2": 0.4, "lel": 18 },
+      "fresh": { "o2": 20.9, "h2s": 0, "co": 0, "co2": 0.04, "lel": 0 },
+      "ventRate": 0.5
+    },
+    "middle": {
+      "label": "中层",
+      "initial": { "o2": 18.7, "h2s": 8, "co": 4, "co2": 1.8, "lel": 5 },
+      "fresh": { "o2": 20.9, "h2s": 0, "co": 0, "co2": 0.04, "lel": 0 },
+      "ventRate": 0.35
+    },
+    "lower": {
+      "label": "下层",
+      "initial": { "o2": 16.8, "h2s": 26, "co": 3, "co2": 4.6, "lel": 2 },
+      "fresh": { "o2": 20.9, "h2s": 0, "co": 0, "co2": 0.04, "lel": 0 },
+      "ventRate": 0.35
+    }
+  },
+  "health": {
+    "mildBelow": 75,
+    "moderateBelow": 45,
+    "severeBelow": 20,
+    "h2sDamagePerPpmSecond": 1.1,
+    "oxygenDamagePerPercentSecond": 2.4
+  }
+}
